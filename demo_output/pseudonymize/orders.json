@@ -1,0 +1,14 @@
+[
+  {
+    "order_id": "A-1001",
+    "customer_email": "user_72a7a5db@redacted.local",
+    "total": "49.00",
+    "note": "support: user_72a7a5db@redacted.local"
+  },
+  {
+    "order_id": "A-1002",
+    "customer_email": "user_e56f609b@redacted.local",
+    "total": "12.00",
+    "note": ""
+  }
+]
