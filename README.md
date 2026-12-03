@@ -57,6 +57,15 @@ Generates realistic synthetic `CSV` / `JSON` / `JSONL` / `SQL` files under
 `demo_output/`, scrubs them in both `redact` and `pseudonymize` modes, and
 verifies **zero residual original PII**. Exit code `0` = all checks passed.
 
+## Pro edition
+
+The free edition scrubs one file at a time. The Pro edition adds a join-safe
+cross-file pseudonymization vault (the same customer keeps the same token in
+CSV, JSON and SQL), a GDPR/SOC2-style audit report, configurable custom
+detectors, and a commercial-use license.
+
+→ **[Get PII Scrub CLI Pro — $12 one-time](https://3275766967876.gumroad.com/l/lralaw)**
+
 ## Disclaimer
 
 This tool helps you *reduce* PII exposure before sharing data. It is **not** a
